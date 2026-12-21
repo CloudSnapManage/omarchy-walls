@@ -1,0 +1,20 @@
+[package]
+name = "omarchy-walls-core"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+description = "Shared core for omarchy-walls: config, state, SQLite index, cache paths, scanner, decoder, pruner"
+
+[dependencies]
+anyhow = "1"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+thiserror = "2"
+blake2 = "0.11"
+rusqlite = { version = "0.44", features = ["bundled"] }
+rayon = "1"
+walkdir = "2"
+image = { version = "0.25", default-features = false, features = ["jpeg", "png", "webp", "bmp"] }
+chrono = "0.4"
+log = "0.4"
+libc = "0.2"
